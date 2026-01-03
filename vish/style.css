@@ -1,0 +1,157 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background: #000103;
+  color: white;
+  
+  
+}
+
+
+/* NAVBAR */
+.navbar {
+  position: fixed;
+  width: 100%;
+  top: 0;
+  padding: 20px 70px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #020617;
+  z-index: 100;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.navbar a {
+  margin-left: 30px;
+  text-decoration: none;
+  color: #cbd5f5;
+  font-size: 16px;
+}
+
+.navbar a:hover {
+  color: #38bdf8;
+}
+
+/* HERO */
+.hero {
+  min-height: 10vh;
+  padding: 140px 80px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.hero-text {
+  max-width: 550px;
+}
+
+.hero-text h3 {
+  font-size: 22px;
+  color: #94a3b8;
+}
+
+.hero-text h1 {
+  font-size: 55px;
+  margin: 10px 0;
+}
+
+.hero-text h2 {
+  font-size: 30px;
+  color: #38bdf8;
+}
+
+.herohook p {
+  margin-top: 15px;
+  line-height: 1.6;
+}
+
+.hero-text button {
+  margin-top: 25px;
+  padding: 12px 30px;
+  background: #38bdf8;
+  border: none;
+  color: black;
+  font-size: 16px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.hero-img img {
+  width: 320px;
+  border-radius: 50%;
+  border: 5px solid #38bdf8;
+}
+
+/* SECTIONS */
+.about, .skills, .projects, .contact {
+  padding: 80px 80px;
+  text-align: center;
+}
+
+.about h2,
+.skills h2,
+.projects h2, 
+.contact h2 {
+  font-size: 40px;
+  margin-bottom: 20px;
+}
+
+/* SKILLS */
+.skills-box {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 25px;
+  margin-top: 40px;
+}
+
+.skill {
+  padding: 25px;
+  background: #0b111f;
+  border-radius: 10px;
+}
+
+/* PROJECTS */
+.project-box {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+  margin-top: 40px;
+}
+
+.project-card {
+  padding: 40px;
+  background: #0f172a;
+  border-radius: 10px;
+}
+
+/* SCROLL */
+html {
+  scroll-behavior: smooth;
+}
+footer{
+  text-align: center;
+  padding: 20px;
+  background: #020617;
+  color: #94a3b8;
+}
+.contact {
+  color: #a6b7be;
+  text-decoration: none;
+  text-align: center;
+  border-radius: 30px;
+  padding: 20px;
+  margin: 10px;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 25px;
+  display: grid;
+}   
